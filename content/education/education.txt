@@ -1,0 +1,15 @@
+title: BS Mass Communication
+school: National University of Sciences and Technology (NUST)
+dates: 2016 – 2021
+
+title: Foundations of UX Design (Google Career Certificate)
+school: Coursera
+dates: Jul 2023
+
+title: Human-Computer Interaction Certification
+school: Ideometrix
+dates: Jul 2022 – Sep 2022
+
+title: Pre-Engineering
+school: Aga Khan Higher Secondary School, Gilgit
+dates: 2014

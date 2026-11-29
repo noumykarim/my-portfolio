@@ -1,0 +1,11 @@
+email: noumykarim@gmail.com
+phone: +923445659949
+location: Islamabad, Pakistan
+linkedin: https://www.linkedin.com/in/noumykarim1
+upwork: https://www.upwork.com/freelancers/~01e6cd69e5baa09515
+behance: https://www.behance.net/noumykarim1
+contact_title: Let’s create something beautiful together
+contact_text: Leave your email and I will reply to start the conversation.
+email_placeholder: your@email.com
+contact_button: Start a conversation
+mail_subject: Project enquiry from your website

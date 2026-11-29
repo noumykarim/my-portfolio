@@ -1,0 +1,12 @@
+# icon names: camera pen play film layers monitor
+icon: camera
+label: Cinematography
+
+icon: pen
+label: Graphic design
+
+icon: play
+label: Video editing
+
+icon: monitor
+label: UI/UX

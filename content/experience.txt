@@ -1,0 +1,20 @@
+# Newest first. Add a new job by copying a block and putting a blank line before it.
+role: Graphic Designer and Media Content Creator (Freelance)
+org: Calibreon International
+dates: Jan 2025 – Present
+text: Visual content for marketing campaigns, working with teams to create assets that match brand goals.
+
+role: Video Editor and Marketing Specialist (Freelance)
+org: Sapien Irix, via Upwork
+dates: Oct 2024 – Present
+text: Video editing, marketing and basic motion graphics. I create visual content and manage projects to strengthen brand presence and engagement across digital platforms.
+
+role: UX/UI Designer (Internship)
+org: Vision X
+dates: Nov 2023 – Dec 2023
+text: Designed intuitive UI/UX for digital products, aligned with brand functionality and look. Created marketing content for product launches and user engagement.
+
+role: Graphic Designing and Video Editing
+org: Upwork
+dates: 2020 – 2021
+text: Worked with clients to deliver polished media that met their branding and content goals.

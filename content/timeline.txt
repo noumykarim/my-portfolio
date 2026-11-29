@@ -1,0 +1,60 @@
+# Bars on the timeline.
+# kind: design (green), video (clay/orange), camera (sand)
+# row: bars with the same row number sit on the same line (use different rows if they overlap)
+# track: the label shown on the left of the row
+# start / end: like  Jan 2025  or just  2021 . Use  present  for current roles.
+label: Upwork
+track: Design and UI
+row: 1
+kind: design
+start: 2020
+end: 2021
+
+label: Vision X
+track: Design and UI
+row: 1
+kind: design
+start: Nov 2023
+end: Dec 2023
+
+label: Calibreon International
+track: Design and UI
+row: 1
+kind: design
+start: Jan 2025
+end: present
+
+label: Sapien Irix
+track: Video and motion
+row: 2
+kind: video
+start: Oct 2024
+end: present
+
+label: Nas Daily Studios
+track: Camera
+row: 3
+kind: camera
+start: Jan 2022
+end: Nov 2023
+
+label: Vogue Event Planners
+track: Camera
+row: 4
+kind: camera
+start: Apr 2022
+end: Nov 2023
+
+label: Najam
+track: Camera
+row: 5
+kind: camera
+start: Jan 2022
+end: Apr 2022
+
+label: A Shooting
+track: Camera
+row: 5
+kind: camera
+start: Mar 2023
+end: Mar 2023

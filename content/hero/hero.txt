@@ -1,0 +1,10 @@
+hero_place: Islamabad, Pakistan
+hero_name: Noman Karim
+hero_lead: Graphic designer, video editor and director of photography, shaping thoughtful visual stories for brands.
+hero_button1: See my work
+hero_button2: Get in touch
+photo: /photo.jpg
+photo_alt: Portrait of Noman Karim
+# Optional: a background picture for the top of the page, for example /bg.jpg (put it in public/)
+hero_bg:
+strip_text: Design · Film · Edit · Create

@@ -1,0 +1,15 @@
+# Menu links. "link" must match a section: #about #work #experience #film #education #contact
+label: About
+link: #about
+
+label: Services
+link: #work
+
+label: Experience
+link: #experience
+
+label: Film
+link: #film
+
+label: Contact
+link: #contact

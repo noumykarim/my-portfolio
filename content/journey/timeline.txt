@@ -1,0 +1,84 @@
+# kind: design | video | camera. Bars with the same row number share a line. Dates: Jan 2025, 2021, or present.
+label: Fiverr
+track: Design and UI
+row: 1
+kind: design
+start: Nov 2019
+end: Mar 2020
+
+label: Ideometrix
+track: Design and UI
+row: 1
+kind: design
+start: Aug 2022
+end: Dec 2022
+
+label: Vision X
+track: Design and UI
+row: 1
+kind: design
+start: Nov 2023
+end: Dec 2023
+
+label: Calibreon International
+track: Design and UI
+row: 1
+kind: design
+start: Jan 2025
+end: present
+
+label: Upwork
+track: Video and editing
+row: 2
+kind: video
+start: May 2024
+end: present
+
+label: Sapien Iris
+track: Video and editing
+row: 3
+kind: video
+start: Oct 2024
+end: present
+
+label: CEO.CA
+track: Video and editing
+row: 4
+kind: video
+start: Feb 2026
+end: Feb 2026
+
+label: Vogue Event Planners
+track: Camera
+row: 5
+kind: camera
+start: Apr 2022
+end: Nov 2023
+
+label: A Shooting Najam
+track: Camera
+row: 6
+kind: camera
+start: Mar 2022
+end: Apr 2022
+
+label: Nas Daily
+track: Camera
+row: 6
+kind: camera
+start: Mar 2023
+end: Mar 2023
+
+label: Chinese Media Group
+track: Camera
+row: 6
+kind: camera
+start: Jun 2023
+end: Jun 2023
+
+label: Ascend Athletics
+track: Camera
+row: 6
+kind: camera
+start: Jul 2023
+end: Jul 2023

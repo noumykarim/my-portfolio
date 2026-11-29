@@ -1,0 +1,28 @@
+# Behance projects (open on Behance). Add YouTube/Vimeo links or video files the same way; see content/README.txt.
+title: Creative Agency Landing Page
+src: https://www.behance.net/noumykarim1
+category: UI/UX
+text: Minimal, clean landing page for a creative marketing agency.
+role: UX/UI Designer
+tools: Figma
+
+title: Restaurant Website and Application
+src: https://www.behance.net/noumykarim1
+category: UI/UX
+text: Website and mobile app design for a restaurant concept.
+role: UX/UI Designer
+tools: Figma
+
+title: Team Fight Fortress Redesign
+src: https://www.behance.net/noumykarim1
+category: UI/UX
+text: Landing page redesign.
+role: UX/UI Designer
+tools: Figma
+
+title: Dark Sports Landing Page for an MMA Club
+src: https://www.behance.net/noumykarim1
+category: UI/UX
+text: Dark-themed landing page design.
+role: UX/UI Designer
+tools: Figma

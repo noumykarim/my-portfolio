@@ -1,0 +1,12 @@
+# Real client feedback from the public Upwork profile (shown with first name and initial, as on Upwork).
+quote: Good skills, fast turnaround, and willing to do as many edits as necessary to deliver a final video that you're happy with.
+name: Romulus B.
+role: Client on Upwork
+
+quote: We are so grateful to have found Nouman! His work on this project has been phenomenal, and we look forward to working with him again in the future.
+name: Christina F.
+role: Client on Upwork
+
+quote: Nouman did a solid job with the video editing. He followed instructions well and delivered on time. His work was clean and met expectations.
+name: Josh A.
+role: Client on Upwork

@@ -1,0 +1,44 @@
+role: Graphic Designer and Media Content Creator (Freelance)
+org: Calibreon International
+dates: Jan 2025 – Present
+text: Create visual content for marketing campaigns and shoot and edit video and photography, working in a team on client projects assigned through the department.
+
+role: Video Editor and Marketing Specialist (Freelance)
+org: Sapien Iris, via Upwork
+dates: Oct 2024 – Present
+text: Video editing, marketing visuals and basic motion graphics for brands, managing projects from brief to delivery.
+
+role: Video Editor (Freelance)
+org: CEO.CA (YouTube channel)
+dates: Feb 2026
+text: Edited one podcast episode every day for a full month and turned seminar footage into publish-ready video.
+
+role: Video Editor, YouTube Content (Freelance)
+org: Upwork (Top Rated, 5.0 rating)
+dates: May 2024 – Present
+text: Edit YouTube explainers and shorts and design thumbnails. Projects include a 2D stick-figure animation series (Jun – Sep 2026), YouTube video production (Feb – Apr 2026) and travel vlog editing (May – Dec 2025).
+
+role: Director of Photography and Videographer (Freelance)
+org: Nas Daily Studios, A Shooting Najam, Vogue Event Planners and more
+dates: Jan 2022 – Nov 2023
+text: Filmed documentaries, vlogs, brand content and events, including SherDil: Emerging Faces of Waziristan (storyboarding and main camera), and led an on-site team coordinating local and international crews.
+
+role: UX/UI Design Intern
+org: Vision X
+dates: Nov 2023 – Dec 2023
+text: Recreated a website, reviewed interface elements and created social media posts for product launches and engagement.
+
+role: UX/UI Trainee and Intern
+org: Ideometrix
+dates: Aug 2022 – Dec 2022
+text: Trained in UX/UI and human-machine interaction, using Figma, Photoshop and Illustrator to design an engaging website.
+
+role: Image Editor (Freelance)
+org: Fiverr
+dates: Nov 2019 – Mar 2020
+text: Edited product, commercial, real-estate and event images, including background removal and colour grading.
+
+role: Photographer
+org: TEDx NUST
+dates: Mar 2019 – Apr 2019
+text: Event photography for TEDx NUST.

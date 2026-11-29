@@ -1,0 +1,15 @@
+icon: pen
+title: Graphic design
+text: Marketing materials, social media graphics, YouTube thumbnails and photo editing that keep every brand consistent.
+
+icon: play
+title: Video and editing
+text: Video editing and post-production that hold attention, with basic motion graphics and 2D animation.
+
+icon: monitor
+title: UI/UX design
+text: Intuitive digital product interfaces that match brand look and function.
+
+icon: camera
+title: Cinematography
+text: Director of Photography and photographer for documentaries, events, weddings and client content.

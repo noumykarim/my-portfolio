@@ -1,0 +1,8 @@
+number: 5.0
+label: rating on Upwork (Top Rated)
+
+number: 2019
+label: freelancing since
+
+number: 10
+label: UX/UI projects on Behance

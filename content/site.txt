@@ -1,0 +1,32 @@
+# Page title and description (shown in the browser tab and on Google)
+page_title: Noman Karim | Graphic Designer and Video Editor
+page_description: Portfolio of Noman Karim: graphic design, video editing, motion graphics, UI/UX and cinematography in Islamabad.
+
+# Top menu and accessibility
+nav_logo: Noman Karim
+skip_link: Skip to content
+
+# First screen
+hero_place: Islamabad, Pakistan
+hero_name: Noman Karim
+hero_lead: Graphic designer, video editor and director of photography, shaping thoughtful visual stories for brands.
+hero_button1: Start a conversation
+hero_button2: View experience →
+photo: /photo.jpg
+photo_alt: Portrait of Noman Karim
+
+# Section headings
+about_title: About
+services_title: What I do
+journey_title: A journey in time
+experience_title: Experience
+camera_title: Behind the camera
+skills_title: Skills
+education_title: Education
+
+# Camera section
+camera_text: Filmed high-quality video for events, promotional material and client projects, working with clients so the footage fits their branding and message.
+camera_role: Director of Photography
+
+# Contact block at the bottom
+contact_title: Let’s create something beautiful together

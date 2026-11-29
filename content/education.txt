@@ -1,0 +1,11 @@
+title: B.A. Mass Communication
+school: National University of Sciences and Technology (NUST)
+dates: 2016 – 2021
+
+title: Google Career Certificate
+school: Coursera
+dates:
+
+title: UX Experience Design and Human-Computer Interaction
+school: Ideometrix
+dates: Jul 2022 – Sep 2022

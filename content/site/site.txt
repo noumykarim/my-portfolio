@@ -1,0 +1,28 @@
+page_title: Noman Karim | Graphic Designer and Video Editor
+page_description: Portfolio of Noman Karim: graphic design, video editing, cinematography and UI/UX in Islamabad.
+nav_logo: Noman Karim
+skip_link: Skip to content
+about_title: About
+services_title: What I do
+work_title: Selected work
+work_intro: Pick a project to watch or view it right here.
+work_empty: New projects are being added. Meanwhile, see my full portfolio on Behance.
+work_cta: View my full portfolio on Behance
+work_close: Close
+work_open: Open project
+work_all: All
+work_more: Load more
+work_prev: Previous
+work_next: Next
+work_role: Role
+work_year: Year
+work_tools: Tools
+journey_title: A journey in time
+experience_title: Experience
+camera_title: Behind the camera
+camera_text: Filmed documentaries, vlogs, brand content and events, working with clients so the footage fits their branding and message.
+camera_role: Director of Photography
+skills_title: Skills
+education_title: Education
+process_title: How I work
+testimonials_title: Kind words

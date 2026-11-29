@@ -1,0 +1,8 @@
+number: 4
+label: DOP clients
+
+number: 3
+label: design disciplines
+
+number: 2
+label: active freelance roles

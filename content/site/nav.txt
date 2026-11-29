@@ -1,0 +1,12 @@
+# Keep the menu to 5 items or fewer.
+label: Work
+link: #work
+
+label: About
+link: #about
+
+label: Experience
+link: #experience
+
+label: Contact
+link: #contact

@@ -1,0 +1,11 @@
+title: Graphic design
+text: Marketing materials, social media and presentation graphics that keep every brand consistent.
+
+title: Video and motion
+text: Video editing and post-production that hold attention, with basic motion graphics and 2D animation.
+
+title: UI/UX design
+text: Intuitive digital product interfaces that match brand look and function.
+
+title: Cinematography
+text: Director of Photography for events, promotional films and client content.

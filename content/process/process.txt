@@ -1,0 +1,15 @@
+icon: sparkle
+title: Understand
+text: I start with your brief, audience and brand so every choice has a reason.
+
+icon: pen
+title: Design
+text: Concepts, storyboards and layouts that you review before production.
+
+icon: camera
+title: Create
+text: Shooting, editing and polishing the final visuals.
+
+icon: arrow
+title: Deliver
+text: Files in the formats you need, ready for your platforms.

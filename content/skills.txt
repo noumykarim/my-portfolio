@@ -1,0 +1,13 @@
+# One skill per line. To show a level, write:  Skill name | Level   (for example: Motion Graphics | Basic)
+Graphic Designing
+Digital Content Creation
+UI/UX Design
+Project Management
+Video Production
+Post-Production
+Communication
+Visual Storytelling
+Storyboarding
+Camera Operation
+Motion Graphics | Basic
+2D Animation | Basic
